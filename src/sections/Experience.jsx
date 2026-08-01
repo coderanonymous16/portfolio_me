@@ -222,7 +222,7 @@ function Experience() {
         <motion.div
           variants={containerVariants}
           className="
-            mt-20
+            mt-16
 
             relative
 
@@ -419,7 +419,7 @@ function Experience() {
         <motion.div
           variants={itemVariants}
           className="
-            mt-20
+            mt-16
 
             border-t
 

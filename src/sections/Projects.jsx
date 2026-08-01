@@ -171,7 +171,7 @@ function Projects() {
         <motion.div
           variants={itemVariants}
           className="
-            mt-16
+            mt-12
 
             flex
 
@@ -507,7 +507,7 @@ function Projects() {
         <motion.div
           variants={itemVariants}
           className="
-            mt-20
+            mt-16
 
             border-t
 

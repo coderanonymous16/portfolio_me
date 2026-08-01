@@ -145,6 +145,7 @@ function Hero() {
   return (
     <section
       id="hero"
+      style={{ paddingTop: '80px' }}
       className="
   relative
   min-h-[calc(100vh-var(--navbar-height))]
@@ -302,6 +303,8 @@ function Hero() {
               leading-[1.05]
 
               text-balance
+
+              
             "
           >
             I Build

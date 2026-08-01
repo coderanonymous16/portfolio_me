@@ -1065,7 +1065,7 @@ textarea {
 @media (max-width: 1024px) {
 
   :root {
-    --navbar-height: 72px;
+    --navbar-height: 80px;
   }
 }
 

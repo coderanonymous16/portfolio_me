@@ -160,7 +160,7 @@ function Skills() {
         <motion.div
           variants={itemVariants}
           className="
-            mt-16
+            mt-12
           "
         >
           <div
@@ -236,7 +236,7 @@ function Skills() {
         <motion.div
           variants={containerVariants}
           className="
-            mt-20
+            mt-16
 
             grid
 
